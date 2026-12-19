@@ -20,8 +20,9 @@ claim" is a complete answer.
 - [ ] Focused on one thing, branched from `main`.
 - [ ] Tests added or updated for any behavior change.
 - [ ] A fidelity change cites a `file:line` witness (or this is not a fidelity change).
-- [ ] The repository's reproduce/test command is green — in `genesis`,
-      `python scripts/reproduce.py --rust`.
+- [ ] The repository's reproduce/test command passed. For Genesis, complete the setup and run
+      `python scripts/reproduce.py --rust` from the Genesis repository root.
+      [Genesis setup](https://github.com/original-bitcoin-laboratory/genesis/blob/main/README.md#reproduce-the-executable-reconstruction)
 - [ ] Does **not** add 2010-era consensus guardrails (overflow, script size, opcode limits). Their
       absence is the subject matter; operational hardening belongs in the running nodes instead.
 - [ ] Preserves the framing: experimental artifact, not money, and no claim that any live chain

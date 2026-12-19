@@ -2,8 +2,8 @@
 
 This is the default for every repository in the
 [original-bitcoin-laboratory](https://github.com/original-bitcoin-laboratory) organization.
-[`genesis`](https://github.com/original-bitcoin-laboratory/genesis) ships its own, with the build
-and test commands specific to that repository; where one exists, it wins.
+Genesis has its own contributor guide with repository-specific build and test commands.
+[Genesis contributor guide](https://github.com/original-bitcoin-laboratory/genesis/blob/main/CONTRIBUTING.md)
 
 Thanks for your interest. This laboratory is an **experimental research and teaching artifact —
 not money.** Contributions that improve fidelity, reproducibility, tests, or documentation are
@@ -40,8 +40,9 @@ Fidelity fixes, tests, documentation, and tooling are all in scope.
 2. Add or update tests for any behavior change.
 3. A **fidelity** change must cite a `file:line` witness in the primary source or the conformance
    documentation.
-4. Run the repository's own reproduce/test command and make sure it stays green. In `genesis` that
-   is `python scripts/reproduce.py --rust`.
+4. Run the repository's own reproduce/test command. For Genesis, use the setup guide to install the
+   Python dependencies and stable Rust toolchain, then run `python scripts/reproduce.py --rust`
+   from the Genesis repository root. [Genesis setup](https://github.com/original-bitcoin-laboratory/genesis/blob/main/README.md#reproduce-the-executable-reconstruction)
 5. Describe what changed and the evidence for it.
 
 ## Scope and framing

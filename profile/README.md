@@ -107,8 +107,10 @@ value-overflow block) is why it declines the claim that the origin was better.
 **Not money, no conclusions, no warranty.** Everything here is experimental laboratory research in
 progress: it shows what re-runnable methods find and stops there. The experimental chains are stamped
 *"not money"* — no premine, no sale, no promises. Authority is **only** the two hash‑verified archives + the whitepaper; everything else
-is measured neutrally against them. Reproduce everything with
-`python genesis/scripts/reproduce.py`.
+is measured neutrally against them.
+
+Follow the Genesis setup guide, then run `python scripts/reproduce.py` from the Genesis checkout
+to reproduce the Python suites and derived artifacts. [Genesis setup and reproduction guide](https://github.com/original-bitcoin-laboratory/genesis/blob/main/README.md#reproduce-the-executable-reconstruction)
 
 MIT © 2026 [parthod0x](https://github.com/original-bitcoin-laboratory) (laboratory tooling); the
 historical Bitcoin sources retain Satoshi Nakamoto's 2009 MIT notice.
