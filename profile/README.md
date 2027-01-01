@@ -112,5 +112,5 @@ is measured neutrally against them.
 Follow the Genesis setup guide, then run `python scripts/reproduce.py` from the Genesis checkout
 to reproduce the Python suites and derived artifacts. [Genesis setup and reproduction guide](https://github.com/original-bitcoin-laboratory/genesis/blob/main/README.md#reproduce-the-executable-reconstruction)
 
-MIT © 2026 [parthod0x](https://github.com/original-bitcoin-laboratory) (laboratory tooling); the
+MIT © 2026–2027 [parthod0x](https://github.com/original-bitcoin-laboratory) (laboratory tooling); the
 historical Bitcoin sources retain Satoshi Nakamoto's 2009 MIT notice.
